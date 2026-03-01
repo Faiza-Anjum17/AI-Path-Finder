@@ -439,4 +439,5 @@ def run_game(ROWS, COLS, algo_name, htype, density):
 # ── MAIN ───────────────────────────────────
 while True:
     ROWS, COLS, algo, htype, density = run_menu()
+
     run_game(ROWS, COLS, algo, htype, density)
